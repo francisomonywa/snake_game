@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/nibbles_01.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\nibbles_01.dir\\src\\main.cpp.obj -c C:\\Users\\franc\\Downloads\\nibbles-main\\nibbles-main\\nibbles-01\\src\\main.cpp",
+  "file": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/src/main.cpp",
+  "output": "CMakeFiles/nibbles_01.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/nibbles_01.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\nibbles_01.dir\\src\\engine.cpp.obj -c C:\\Users\\franc\\Downloads\\nibbles-main\\nibbles-main\\nibbles-01\\src\\engine.cpp",
+  "file": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/src/engine.cpp",
+  "output": "CMakeFiles/nibbles_01.dir/src/engine.cpp.obj"
+},
+{
+  "directory": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/nibbles_01.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\nibbles_01.dir\\src\\draw.cpp.obj -c C:\\Users\\franc\\Downloads\\nibbles-main\\nibbles-main\\nibbles-01\\src\\draw.cpp",
+  "file": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/src/draw.cpp",
+  "output": "CMakeFiles/nibbles_01.dir/src/draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/nibbles_01.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\nibbles_01.dir\\src\\input.cpp.obj -c C:\\Users\\franc\\Downloads\\nibbles-main\\nibbles-main\\nibbles-01\\src\\input.cpp",
+  "file": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/src/input.cpp",
+  "output": "CMakeFiles/nibbles_01.dir/src/input.cpp.obj"
+},
+{
+  "directory": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/nibbles_01.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\nibbles_01.dir\\src\\snakesection.cpp.obj -c C:\\Users\\franc\\Downloads\\nibbles-main\\nibbles-main\\nibbles-01\\src\\snakesection.cpp",
+  "file": "C:/Users/franc/Downloads/nibbles-main/nibbles-main/nibbles-01/src/snakesection.cpp",
+  "output": "CMakeFiles/nibbles_01.dir/src/snakesection.cpp.obj"
+}
+]
